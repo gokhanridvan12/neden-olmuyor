@@ -1,0 +1,2 @@
+yaparsan olur
+olmazsa
